@@ -2,7 +2,7 @@ Journey PH
 
 A small travel website for browsing places in the Philippines, viewing their photos, finding them on a map and saving the ones you want to visit.
 
-Try it: ADD_YOUR_VERCEL_LINK
+Try it: https://travel-design-inky.vercel.app/
 
 The brief
 
