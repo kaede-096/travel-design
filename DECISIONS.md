@@ -22,3 +22,6 @@ This record covers the three architecture choices in Journey PH that would be ha
 - **Alternatives considered:** Mapbox or Google Maps SDKs with live search/routing APIs, or skipping the map and showing static region cards.
 - **Why this one:** No API keys or billing setup are needed to run the project locally or review a demo, and the map still lets visitors locate every place in the catalog.
 - **What it costs:** There is no live search, directions, or dynamic inventory, and if Esri tiles fail or slow down, the map degrades without a rich fallback. Switching to a commercial tile/routing provider later would require reworking marker popups, attribution, and offline expectations.
+
+## 4. Keep map attribution and fallback notes documented
+- **Why:** Records tile limitations and future migration trade-offs for reviewers.
