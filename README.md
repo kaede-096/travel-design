@@ -57,3 +57,5 @@ Failed photos or map tiles show no error message.
 Built with
 
 React, Vite, Tailwind CSS, GSAP and Leaflet, with map tiles from Esri.
+Live demo note: Add your Vercel URL here once published.
+Comparison: Tripadvisor / Google Maps destination discovery.
