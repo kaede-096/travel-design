@@ -61,7 +61,6 @@ function Typewriter() {
     return () => clearTimeout(timer);
   }, [reduced, length, erasing, phrase]);
 
-  // Hidden copies of every line keep the layout from jumping
   return (
     <span aria-hidden="true" className="grid">
       {PHRASES.map((text) => (
